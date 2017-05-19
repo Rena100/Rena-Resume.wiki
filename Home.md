@@ -1,4 +1,6 @@
 Welcome to the Rena-Resume wiki!
+Technical Project Manager that is process focused and strategy driven.  Tracking data includes implementing continuous lean process improvements, documentation which increases productivity and profitability by 25 percent. I am unique because of my background in engineering and business system analysis the clients’ needs are meet by initiating a value stream approach by implementing business awareness, then solutions.
+
 MS in Project Manager and Technology Management
 Improved SharePoint documentation process predicted cost savings of $75,000
 Achieved cost savings of $800,000 using six sigma and lean applications process
